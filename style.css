@@ -1,0 +1,600 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+/* =========================================
+   GENERAL PAGE STYLING
+   ========================================= */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #FAF9F7;
+      color: #333333;
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    /* Narrow, centered content column */
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 60px 24px 80px;
+    }
+
+
+/* =========================================
+   HEADINGS
+   ========================================= */
+    h1 {
+      font-size: 30px;
+      font-weight: 600;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: 23px;
+      font-weight: 600;
+      margin-top: 40px;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 32px;
+      margin-bottom: 18px;
+    }
+
+
+/* =========================================
+   PARAGRAPHS AND LINKS
+   ========================================= */
+    p {
+      margin-top: 0;
+      margin-bottom: 18px;
+    }
+
+    a {
+      color: #07285B;
+      text-decoration: none;
+      transition: color 0.5s ease;
+    }
+
+    a:hover {
+      color: #DAA520;
+      text-decoration: underline;
+    }
+
+
+/* =========================================
+   INTRODUCTION
+   ========================================= */
+
+    .intro {
+      margin-bottom: 48px;
+    }
+
+    /* Academic position */
+
+    .position {
+      color: #333333;
+      font-size: 17px;
+      font-weight: 500;
+      margin-bottom: 2px;
+    }
+
+    /* Institutional affiliation */
+
+    .affiliation {
+      color: #666666;
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 24px;
+    }
+
+
+/* =========================================
+   CONTACT BUTTONS
+   ========================================= */
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+      margin-bottom: 0;
+    }
+
+    /* All three buttons have identical dimensions */
+
+    .contact-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+
+      width: 48px;
+      height: 38px;
+      padding: 8px;
+
+      /* Original website colors */
+      background-color: transparent;
+      color: #07285B;
+      border: 1px solid #07285B;
+
+      border-radius: 4px;
+
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1;
+      text-align: center;
+      text-decoration: none;
+
+      transition: background-color 0.5s ease,
+                  color 0.5s ease;
+    }
+
+    /* Original navy hover effect */
+
+    .contact-button:hover {
+      background-color: #07285B;
+      color: #F7F6F2;
+      text-decoration: none;
+    }
+
+    /* Keyboard accessibility */
+
+    .contact-button:focus-visible {
+      outline: 2px solid #07285B;
+      outline-offset: 3px;
+    }
+
+    /* SVG icons for Email and Google Scholar */
+
+    .contact-button svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+
+/* =========================================
+   PORTRAIT
+   ========================================= */
+    .portrait {
+      width: 140px;
+      height: auto;
+      float: right;
+      margin: 0 0 20px 30px;
+      border-radius: 3px;
+    }
+    
+    .portrait {
+      width: 140px;
+      height: auto;
+      float: right;
+      margin: 0 0 20px 30px;
+    
+      border: 5px solid white;
+      border-radius: 6px;
+      box-shadow: 0px 0px 20px gray;
+    
+      box-sizing: border-box;
+    }
+
+    /* Clear the float after the introduction */
+
+    .intro::after {
+      content: "";
+      display: block;
+      clear: both;
+    }
+
+
+/* =========================================
+   RESEARCH SECTIONS
+   ========================================= */
+    h2 {
+      color: #333333;
+      font-size: 23px;
+      font-weight: 600;
+    
+      margin-top: 40px;
+      margin-bottom: 12px;
+    
+      padding-top: 24px;
+      border-top: 1px solid #dddddd;
+    }
+    
+    h3 {
+      color: #888888;
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 20px;
+      margin-bottom: 16px;
+    }
+    
+    /* Less space between Research and Publications */
+    
+    h2 + h3 {
+      margin-top: 8px;
+    }
+
+    .paper {
+      margin-bottom: 24px;
+    }
+
+    /* Title and button on the same row */
+    .paper-heading {
+      position: relative;
+      padding-right: 95px;
+      margin-bottom: 0;
+    }
+    
+    /*
+    .paper-heading {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 0px;
+    }
+    */ 
+    
+    /* Navy paper title */
+
+    .paper-title {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      flex: 1;
+      min-width: 0;
+      font-size: 16px;
+
+      color: #07285B;
+      font-weight: 600;
+      line-height: 1.4;
+      margin: 0;
+    }
+
+    /* Small document icon before each paper title */
+
+    .paper-title::before {
+      content: "";
+      display: inline-block;
+      flex: 0 0 16px;
+      width: 16px;
+      height: 16px;
+      margin-top: 4px;
+
+      background-color: #07285B;
+
+      -webkit-mask:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+        center / contain no-repeat;
+
+      mask:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+        center / contain no-repeat;
+    }
+
+    /* Right-aligned paper buttons */
+
+    .paper-link {
+      position: absolute;
+      top: 0;
+      right: 0;
+    
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      box-sizing: border-box;
+    
+      min-width: 65px;
+      height: 28px;
+      padding: 4px 6px;
+    
+      background-color: #F7F6F2;
+      color: #07285B;
+      border: 1px solid #07285B;
+      border-radius: 4px;
+    
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1;
+      text-decoration: none;
+    
+      transition: background-color 0.5s ease,
+                  color 0.5s ease;
+    }
+    
+    /* Chain-link icon */
+    
+    .paper-link svg {
+      width: 11px;
+      height: 11px;
+      flex-shrink: 0;
+    
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    
+    /* Navy background and white text on hover */
+    
+    .paper-link:hover {
+      background-color: #07285B;
+      color: #ffffff;
+      text-decoration: none;
+    }
+    
+    /*
+    .paper-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      flex-shrink: 0;
+
+      min-width: 65px;
+      height: 30px;
+      padding: 4px 10px;
+
+      background-color: #ffffff;
+      color: #07285B;
+      border: 1px solid #07285B;
+      border-radius: 4px;
+
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1;
+      text-decoration: none;
+
+      transition: background-color 0.5s ease,
+                  color 0.5s ease;
+    }
+
+    /* Navy background, white text on hover */
+
+    .paper-link:hover {
+      background-color: #07285B;
+      color: #ffffff;
+      text-decoration: none;
+    }
+    */
+
+    .paper-link:focus-visible {
+      outline: 2px solid #07285B;
+      outline-offset: 3px;
+    }
+
+    /* Multiple buttons for one paper */
+
+    .paper-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    /* Coauthors */
+
+    .paper-authors {
+      color: #555555;
+      font-size: 14px;
+      margin-bottom: 0px;
+    }
+
+    /* Coauthor hyperlinks */
+
+    .paper-authors a {
+      color: #07285B;
+      text-decoration: none;
+      transition: color 0.5s ease;
+    }
+
+    .paper-authors a:hover {
+      color: #DAA520;
+      text-decoration: none;
+    }
+
+    /* Publication details */
+
+    .paper-details {
+      color: #666666;
+      font-style: italic;
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+
+    /* Work-in-progress descriptions */
+
+    .paper-description {
+      color: #555555;
+      margin-top: 7px;
+      margin-bottom: 0;
+    }
+
+    /* Align text with title after document icon */
+
+    .paper-authors,
+    .paper-details,
+    .paper-description {
+      padding-left: 25px;
+    }
+
+
+/* =========================================
+   MOBILE SCREENS
+   ========================================= */
+    @media (max-width: 600px) {
+
+      main {
+        padding: 30px 20px 50px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .portrait {
+        width: 110px;
+        margin-left: 18px;
+        margin-bottom: 12px;
+      }
+
+      .contact-links {
+        gap: 8px;
+      }
+
+      /* Keep buttons the same size on mobile */
+
+      .contact-button {
+        width: 48px;
+        height: 38px;
+      }
+
+    }
+
+    /* Compact paper layout on small screens */
+
+    @media (max-width: 500px) {
+
+      .paper-heading {
+        gap: 10px;
+      }
+
+      .paper-link {
+        min-width: 54px;
+        padding: 4px 7px;
+        font-size: 12px;
+      }
+
+      .paper-title {
+        gap: 7px;
+      }
+
+      .paper-authors,
+      .paper-details,
+      .paper-description {
+        padding-left: 23px;
+      }
+
+    }
+
+
+
+/* =========================================
+   EXPANDABLE WORK IN PROGRESS
+   ========================================= */
+
+    .wip-item {
+      margin: 0;
+    }
+    
+    /* Clickable title and coauthors */
+    
+    .wip-item summary {
+      position: relative;
+      display: block;
+      padding-left: 25px;
+    
+      cursor: pointer;
+      list-style: none;
+    }
+    
+    /* Remove browser's default triangle */
+    
+    .wip-item summary::-webkit-details-marker {
+      display: none;
+    }
+    
+    .wip-item summary::marker {
+      content: "";
+    }
+    
+    /* Filled navy triangle */
+    
+    .wip-item summary::before {
+      content: "▶";
+      position: absolute;
+      left: 3px;
+      top: 5px;
+    
+      color: #07285B;
+      font-size: 12px;
+      line-height: 1;
+    }
+    
+    /* Downward triangle when expanded */
+    
+    .wip-item[open] summary::before {
+      content: "▼";
+    }
+    
+    /* Bold navy title */
+    
+    .wip-title {
+      display: block;
+      color: #07285B;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    
+    /* Coauthors */
+    
+    .wip-authors {
+      display: block;
+      color: #555555;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    
+    /* Coauthor hyperlinks */
+    
+    .wip-authors a {
+      color: #07285B;
+      text-decoration: none;
+      transition: color 0.5s ease;
+    }
+    
+    .wip-authors a:hover {
+      color: #DAA520;
+      text-decoration: none;
+    }
+    
+    /* Expanded description with vertical line */
+    
+    .wip-content {
+      margin-top: 10px;
+      margin-left: 25px;
+      padding: 0px 0 0px 14px;
+    
+      border-left: 1px solid #555555;
+    }
+    
+    /* Description text */
+    
+    .wip-abstract {
+      color: #555555;
+      font-size: 13px;
+      line-height: 1.6;
+      margin: 0;
+    }
+    
+    /* Keyboard accessibility */
+    
+    .wip-item summary:focus-visible {
+      outline: 2px solid #07285B;
+      outline-offset: 3px;
+    }
