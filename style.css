@@ -295,9 +295,9 @@
       gap: 5px;
       box-sizing: border-box;
     
-      min-width: 65px;
-      height: 28px;
-      padding: 4px 6px;
+      min-width: 60px; /* Previously 65px */
+      height: 25px; /* Previously 28px */
+      padding: 3px 5px; /* Previously 4px 6px */
     
       background-color: #F7F6F2;
       color: #07285B;
@@ -323,8 +323,8 @@
     /* Chain-link icon */
     
     .paper-link svg {
-      width: 11px;
-      height: 11px;
+      width: 10px; /* Previously 11px */
+      height: 10px; /* Previously 11px */
       flex-shrink: 0;
     
       fill: none;
