@@ -379,17 +379,20 @@
 
     .paper-actions {
       position: absolute;
-     top: 0;
-     right: 0;
+      top: 0;
+      right: 0;
    
-     display: flex;
-     flex-wrap: wrap;
-     justify-content: flex-end;
-     gap: 6px;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+      white-space: nowrap;
     }
 
    .paper-heading:has(.paper-actions .paper-link:nth-child(2)) {
-     padding-right: 155px;
+     padding-right: 165px;
    }
 
     /* Coauthors */
