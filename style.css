@@ -287,9 +287,7 @@
     /* Right-aligned paper buttons */
 
     .paper-link {
-      position: absolute;
-      top: 0;
-      right: 0;
+      position: static;
     
       display: inline-flex;
       align-items: center;
@@ -380,11 +378,19 @@
     /* Multiple buttons for one paper */
 
     .paper-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 6px;
+      position: absolute;
+     top: 0;
+     right: 0;
+   
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: flex-end;
+     gap: 6px;
     }
+
+   .paper-heading:has(.paper-actions .paper-link:nth-child(2)) {
+     padding-right: 155px;
+   }
 
     /* Coauthors */
 
