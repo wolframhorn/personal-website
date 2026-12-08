@@ -312,7 +312,14 @@
       transition: background-color 0.5s ease,
                   color 0.5s ease;
     }
-    
+
+   /* Keep single paper buttons aligned with the title */
+   .paper-heading > .paper-link {
+     position: absolute;
+     top: 0;
+     right: 0;
+   }
+
     /* Chain-link icon */
     
     .paper-link svg {
