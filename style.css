@@ -296,7 +296,7 @@
       box-sizing: border-box;
     
       min-width: 55px; /* Previously 65px */
-      height: 20px; /* Previously 28px */
+      height: 23px; /* Previously 28px */
       padding: 2px 4px; /* Previously 4px 6px */
     
       background-color: #F7F6F2;
