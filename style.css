@@ -614,3 +614,45 @@
       outline: 2px solid #07285B;
       outline-offset: 3px;
     }
+
+
+/* =========================================
+   FINAL PAPER BUTTON POSITIONING
+   ========================================= */
+
+/* All paper headings */
+.paper-heading {
+  position: relative;
+}
+
+/* Single-button entries */
+.paper-heading > a.paper-link {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+/* Multiple-button entries */
+.paper-heading > .paper-actions {
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+/* Buttons inside a multiple-button group */
+.paper-heading > .paper-actions > a.paper-link {
+  position: static;
+  flex-shrink: 0;
+}
+
+/* Reserve space for two buttons */
+.paper-heading:has(.paper-actions > a.paper-link:nth-child(2)) {
+  padding-right: 165px;
+}
+
